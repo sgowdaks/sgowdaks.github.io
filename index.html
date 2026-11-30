@@ -1816,9 +1816,9 @@
 
     </div><!-- end stick-figures-container -->
     <h1>Shivani <span class="highlight">Gowda KS</span></h1>
-    <div class="subtitle">Cloud Engineer & ML Enthusiast</div>
+    <div class="subtitle">Cloud, AI &amp; ML Systems Engineer</div>
     <p style="max-width: 700px; margin: 1rem auto 2rem; font-size: 1rem;">
-      Building ML tools and exploring the world of LLMs—because who isn’t thrilled by agents redefining how tasks get done?
+      Building ML tools, LLM inference pipelines, and agentic workflows—bridging cloud infrastructure, networking, and applied AI.
     </p>
     
     <!-- Social Links -->
@@ -1875,7 +1875,7 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
         <div class="experience-section">
           <h3><i class="fas fa-briefcase"></i> Professional Experience</h3>
 
-          <!-- Cloud Engineer (left intentionally blank per request) -->
+          <!-- LTIMindtree -->
           <div class="experience-item" onclick="toggleExperience(this)">
             <div class="experience-header">
               <div class="experience-logo">
@@ -1883,30 +1883,13 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
               </div>
               <div class="experience-basic-info">
                 <h4>Cloud Engineer (Vendor to Microsoft)</h4>
-                <div class="company">LTIMindtree · Bellevue, WA, USA</div>
+                <div class="company">LTIMindtree · Redmond / Bellevue, WA, USA</div>
                 <div class="duration">March 2024 – Present</div>
               </div>
             </div>
             <div class="experience-details">
-              <p>Details to be added.</p>
-            </div>
-          </div>
-
-                    <!-- Flavor -->
-          <div class="experience-item" onclick="toggleExperience(this)">
-            <div class="experience-header">
-              <div class="experience-logo">
-                <img src="assets/flavor_app_logo.jpg" alt="Flavor logo" />
-              </div>
-              <div class="experience-basic-info">
-                <h4>Machine Learning Engineer (Contract)</h4>
-                <div class="company">Flavor · Remote, USA</div>
-                <div class="duration">Nov 2023 – Jan 2024</div>
-              </div>
-            </div>
-            <div class="experience-details">
-              <p><strong>Tools:</strong> Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias vel voluptatibus sit odit architecto tempore praesentium dignissimos possimus aperiam ducimus dolore neque, unde voluptatum obcaecati iusto! Suscipit quidem unde eligendi?</p>
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore ducimus, neque facilis animi iusto corrupti aliquam doloremque! Optio quisquam pariatur sunt aliquid vel, dolore beatae, excepturi, iure soluta in quidem.</p>
+              <p><strong>Tools:</strong> Azure AI Foundry, Copilot, Fabric, Power BI, Azure Networking (L3/L7), KQL</p>
+              <p>Lead front-door technical scoping for incoming client engagements on the Cloud Acceleration team across Azure AI Foundry/Copilot agents, Microsoft Fabric/Power BI, and multi-cloud/on-prem-to-Azure migrations, collaborating across Solution Architects and engineering teams on architectural feasibility and onboarding. Previously diagnosed client production issues across Azure L3/L7 networking (VNets, VPN Gateways, ExpressRoute, Load Balancers, Private Endpoints) and Azure AI/ML services using KQL telemetry.</p>
             </div>
           </div>
 
@@ -2101,27 +2084,18 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
 
     <section id="projects" class="section">
       <h2><i class="icon fas fa-code"></i>Projects</h2>
-      <p>Some of the projects I've worked on in cloud engineering and automation</p>
+      <p>Selected work in LLM inference, retrieval-augmented generation, and applied ML systems</p>
       
       <div class="projects-grid">
-        <!-- <div class="project-card" onclick="openProjectModal('project1')">
-          <h4><i class="fab fa-microsoft"></i> Azure Network Automation</h4>
+        <div class="project-card" onclick="openProjectModal('project-llm-inference')">
+          <h4>llm-inference: ONNX LLM Inference Engine</h4>
           <div class="tech-stack">
-            <span class="tech-tag">Azure</span>
+            <span class="tech-tag">C++</span>
             <span class="tech-tag">Python</span>
-            <span class="tech-tag">PowerShell</span>
+            <span class="tech-tag">ONNX Runtime</span>
+            <span class="tech-tag">CUDA</span>
           </div>
-          <p>Automated network provisioning and monitoring system for enterprise Azure deployments.</p>
-        </div> -->
-
-        <div class="project-card" onclick="openProjectModal('project2')">
-          <h4>Multi-Modal Food Classification in a Diet Tracking System</h4>
-          <div class="tech-stack">
-            <span class="tech-tag">PyTorch</span>
-            <span class="tech-tag">Vision</span>
-            <span class="tech-tag">Speech</span>
-          </div>
-          <p>Leveraged multi-modal deep learning techniques (vision + spoken inputs) to classify food items for a diet-tracking system. Built data pipelines and preprocessing for large-scale training.</p>
+          <p>Inference engine for Qwen language models in C++ and Python with Hugging Face-to-ONNX export, tokenizer integration, and KV-cache reuse across CPU and CUDA.</p>
         </div>
 
         <div class="project-card" onclick="openProjectModal('project3')">
@@ -2134,35 +2108,26 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
           <p>Multi-level web crawler with Solr-powered indexing and retrieval; integrates Spark for parallel processing and scalable text indexing. Open sourced and published to PyPI.</p>
         </div>
 
-        <!-- <div class="project-card" onclick="openProjectModal('project4')">
-          <h4><i class="fas fa-shield-alt"></i> Security Compliance Automation</h4>
+        <div class="project-card" onclick="openProjectModal('project-shimmy')">
+          <h4>Shimmy: In-Browser WebLLM + RAG Agent</h4>
           <div class="tech-stack">
-            <span class="tech-tag">Azure Policy</span>
-            <span class="tech-tag">Security Center</span>
-            <span class="tech-tag">PowerShell</span>
+            <span class="tech-tag">WebLLM</span>
+            <span class="tech-tag">WebGPU</span>
+            <span class="tech-tag">Transformers.js</span>
+            <span class="tech-tag">RAG</span>
           </div>
-          <p>Automated compliance monitoring and remediation system for enterprise security policies.</p>
-        </div> -->
+          <p>Client-side AI assistant running 100% in the browser using WebGPU and local MiniLM embeddings to answer questions over my portfolio and technical blog posts.</p>
+        </div>
 
-        <!-- <div class="project-card" onclick="openProjectModal('project5')">
-          <h4><i class="fas fa-robot"></i> DevOps Pipeline Optimizer</h4>
+        <div class="project-card" onclick="openProjectModal('project2')">
+          <h4>Multi-Modal Food Classification in a Diet Tracking System</h4>
           <div class="tech-stack">
-            <span class="tech-tag">Azure DevOps</span>
-            <span class="tech-tag">CI/CD</span>
-            <span class="tech-tag">YAML</span>
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">Vision</span>
+            <span class="tech-tag">Speech</span>
           </div>
-          <p>Automated pipeline optimization tool that reduces build times and improves deployment efficiency.</p>
-        </div> -->
-
-        <!-- <div class="project-card" onclick="openProjectModal('project6')">
-          <h4><i class="fas fa-database"></i> Cloud Cost Analytics Dashboard</h4>
-          <div class="tech-stack">
-            <span class="tech-tag">Power BI</span>
-            <span class="tech-tag">Azure Cost Management</span>
-            <span class="tech-tag">Python</span>
-          </div>
-          <p>Real-time cost analytics and forecasting dashboard for multi-cloud resource optimization.</p>
-        </div> -->
+          <p>Leveraged multi-modal deep learning techniques (vision + spoken inputs) to classify food items for a diet-tracking system. Built data pipelines and preprocessing for large-scale training.</p>
+        </div>
       </div>
 
       <!-- Load More Button -->
@@ -2174,6 +2139,74 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
       </div>
 
       <!-- Project Modals -->
+      <div id="project-llm-inference" class="project-modal">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title">llm-inference: ONNX LLM Inference Engine</h3>
+            <button class="modal-close" onclick="closeProjectModal('project-llm-inference')">×</button>
+          </div>
+          <div class="modal-links">
+            <a href="https://github.com/sgowdaks/llm-inference" class="modal-link" target="_blank">
+              <i class="fab fa-github"></i> GitHub Repo
+            </a>
+            <a href="posts/llm-inference.html" class="modal-link">
+              <i class="fas fa-book-open"></i> Technical Write-up
+            </a>
+          </div>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">C++</span>
+            <span class="modal-tech-tag">Python</span>
+            <span class="modal-tech-tag">ONNX Runtime</span>
+            <span class="modal-tech-tag">CUDA</span>
+            <span class="modal-tech-tag">Hugging Face</span>
+          </div>
+          <p class="modal-description">
+            Built an ONNX Runtime inference engine for Qwen language models supporting both C++ and Python execution across CPU and CUDA, with end-to-end model export from Hugging Face.
+          </p>
+          <div class="modal-features">
+            <h4>Key Features:</h4>
+            <ul>
+              <li>End-to-end Hugging Face-to-ONNX export pipeline for Qwen models</li>
+              <li>C++ and Python inference runtimes supporting CPU and CUDA execution</li>
+              <li>KV-cache reuse and tokenizer integration for autoregressive generation</li>
+              <li>Configurable model and runtime paths for flexible deployment</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="project-shimmy" class="project-modal">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title">Shimmy: In-Browser WebLLM + RAG Agent</h3>
+            <button class="modal-close" onclick="closeProjectModal('project-shimmy')">×</button>
+          </div>
+          <div class="modal-links">
+            <a href="https://github.com/sgowdaks/sgowdaks.github.io" class="modal-link" target="_blank">
+              <i class="fab fa-github"></i> GitHub Repo
+            </a>
+          </div>
+          <div class="modal-tech-stack">
+            <span class="modal-tech-tag">WebLLM</span>
+            <span class="modal-tech-tag">WebGPU</span>
+            <span class="modal-tech-tag">Transformers.js</span>
+            <span class="modal-tech-tag">JavaScript</span>
+            <span class="modal-tech-tag">RAG</span>
+          </div>
+          <p class="modal-description">
+            Built a zero-backend, client-side AI assistant embedded directly on this portfolio website using WebLLM (SmolLM2 via WebGPU) and in-browser vector search.
+          </p>
+          <div class="modal-features">
+            <h4>Key Features:</h4>
+            <ul>
+              <li>Runs LLM inference client-side via WebGPU with no external API server</li>
+              <li>Pre-computes embeddings (all-MiniLM-L6-v2) across bio and blog posts with automatic keyword fallback</li>
+              <li>Retrieves top-k relevant context chunks per query to ground responses</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
       <div id="project1" class="project-modal">
         <div class="modal-content">
           <div class="modal-header">
@@ -2425,7 +2458,7 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
       <p>Let's connect - reach out via email, LinkedIn, or check out my work on GitHub.</p>
       
       <div class="contact-links">
-        <a href="mailto:gowdaks.shivani@gmail.com" class="contact-link email">
+        <a href="mailto:shivanigowdaks@gmail.com" class="contact-link email">
           <i class="fas fa-envelope"></i>
           <span>Email</span>
         </a>

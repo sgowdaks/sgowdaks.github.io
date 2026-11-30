@@ -46,10 +46,12 @@ BIO_TEXT = (
     # ── Work experience ──────────────────────────────────────────────────────
     "PROFESSIONAL EXPERIENCE: "
 
-    "Cloud Engineer at LTIMindtree (vendor to Microsoft), Bellevue WA, March 2024 – Present. "
-    "Working on Azure cloud infrastructure and AI/ML systems at Microsoft. "
-
-    "Machine Learning Engineer (Contract) at Flavor, Remote USA, November 2023 – January 2024. "
+    "Cloud Engineer at LTIMindtree (vendor to Microsoft), Redmond / Bellevue WA, March 2024 – Present. "
+    "Leads front-door technical scoping for incoming client engagements on the Cloud Acceleration team across "
+    "Azure AI Foundry/Copilot agents, Microsoft Fabric/Power BI, and multi-cloud/on-prem-to-Azure migrations, "
+    "collaborating across Solution Architects and engineering teams on architectural feasibility and onboarding. "
+    "Previously diagnosed client production issues across Azure L3/L7 networking (VNets, VPN Gateways, "
+    "ExpressRoute, Load Balancers, Private Endpoints) and Azure AI/ML services using Kusto Query Language (KQL). "
 
     "Machine Learning Engineer (Intern then Full-time) at PixStory, Remote USA, January 2023 – December 2023. "
     "Tools: Python, Flask, SQLite, Apache Airflow, BERT, NLLB, Transformers. "

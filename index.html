@@ -2108,15 +2108,16 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
           <p>Multi-level web crawler with Solr-powered indexing and retrieval; integrates Spark for parallel processing and scalable text indexing. Open sourced and published to PyPI.</p>
         </div>
 
-        <div class="project-card" onclick="openProjectModal('project-shimmy')">
-          <h4>Shimmy: In-Browser WebLLM + RAG Agent</h4>
+        <div class="project-card" onclick="openProjectModal('project-mlops')">
+          <h4>MLOps-projects: End-to-End MLOps Pipelines</h4>
           <div class="tech-stack">
-            <span class="tech-tag">WebLLM</span>
-            <span class="tech-tag">WebGPU</span>
-            <span class="tech-tag">Transformers.js</span>
-            <span class="tech-tag">RAG</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">Kubernetes</span>
+            <span class="tech-tag">Qdrant</span>
+            <span class="tech-tag">Redis &amp; Celery</span>
           </div>
-          <p>Client-side AI assistant running 100% in the browser using WebGPU and local MiniLM embeddings to answer questions over my portfolio and technical blog posts.</p>
+          <p>End-to-end MLOps engineering repository covering FastAPI model serving, containerization with Docker, Kubernetes &amp; Azure deployments, Qdrant vector RAG, and async Redis/Celery task queues.</p>
         </div>
 
         <div class="project-card" onclick="openProjectModal('project2')">
@@ -2175,33 +2176,36 @@ If you’re into thoughtful engineering, LLM experiments, or the art of making m
         </div>
       </div>
 
-      <div id="project-shimmy" class="project-modal">
+      <div id="project-mlops" class="project-modal">
         <div class="modal-content">
           <div class="modal-header">
-            <h3 class="modal-title">Shimmy: In-Browser WebLLM + RAG Agent</h3>
-            <button class="modal-close" onclick="closeProjectModal('project-shimmy')">×</button>
+            <h3 class="modal-title">MLOps-projects: End-to-End MLOps Pipelines</h3>
+            <button class="modal-close" onclick="closeProjectModal('project-mlops')">×</button>
           </div>
           <div class="modal-links">
-            <a href="https://github.com/sgowdaks/sgowdaks.github.io" class="modal-link" target="_blank">
+            <a href="https://github.com/sgowdaks/MLOps-projects" class="modal-link" target="_blank">
               <i class="fab fa-github"></i> GitHub Repo
             </a>
           </div>
           <div class="modal-tech-stack">
-            <span class="modal-tech-tag">WebLLM</span>
-            <span class="modal-tech-tag">WebGPU</span>
-            <span class="modal-tech-tag">Transformers.js</span>
-            <span class="modal-tech-tag">JavaScript</span>
-            <span class="modal-tech-tag">RAG</span>
+            <span class="modal-tech-tag">FastAPI</span>
+            <span class="modal-tech-tag">Docker</span>
+            <span class="modal-tech-tag">Kubernetes</span>
+            <span class="modal-tech-tag">Qdrant</span>
+            <span class="modal-tech-tag">Redis</span>
+            <span class="modal-tech-tag">Celery</span>
           </div>
           <p class="modal-description">
-            Built a zero-backend, client-side AI assistant embedded directly on this portfolio website using WebLLM (SmolLM2 via WebGPU) and in-browser vector search.
+            Comprehensive MLOps engineering repository building production ML infrastructure from the ground up—spanning API serving, containerization, orchestration, vector search, and asynchronous job processing.
           </p>
           <div class="modal-features">
             <h4>Key Features:</h4>
             <ul>
-              <li>Runs LLM inference client-side via WebGPU with no external API server</li>
-              <li>Pre-computes embeddings (all-MiniLM-L6-v2) across bio and blog posts with automatic keyword fallback</li>
-              <li>Retrieves top-k relevant context chunks per query to ground responses</li>
+              <li>FastAPI service endpoints for low-latency model and inference serving</li>
+              <li>Dockerized application builds with multi-stage optimization and dependency isolation</li>
+              <li>Kubernetes manifests and Azure deployment configurations for scalable API and worker pods</li>
+              <li>Qdrant vector database indexing, query API, and RAG pipeline implementation</li>
+              <li>Distributed asynchronous task processing with Redis and Celery workers</li>
             </ul>
           </div>
         </div>
